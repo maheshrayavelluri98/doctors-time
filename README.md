@@ -24,6 +24,6 @@ Browse and schedule appointments with specialist doctors in various fields.
 📦 Installation & Setup
 Clone the repository and install dependencies.
 
-git clone https://github.com/maheshrayavelluri98/icarepro.git
+git clone https://github.com/maheshrayavelluri98/doctors-time.git
 npm install
 npm run dev
